@@ -1,0 +1,26 @@
+SUCHIT PLUMBING CONTRACTORS - EDITABLE WEBSITE
+
+Main file:
+- index.html (logo is embedded inside the HTML so it remains visible even when opened on its own)
+- assets/suchit-full-brand-with-phone.webp (separate editable logo source)
+
+Name placement:
+- Website text shows proprietor name as Balu Aware.
+- The logo artwork alone displays "B.K. Aware | 9766031310", as requested.
+
+Font:
+- Calibri family is bundled locally using Carlito font files for consistent display across devices.
+
+Contact:
+- Call links use tel:+919766031310 and open the phone dialler.
+- WhatsApp links use https://wa.me/919766031310 and open the WhatsApp chat.
+- Fixed Call and WhatsApp buttons remain visible while scrolling.
+
+Editing:
+- Edit index.html to update text, services, number, gallery, or other website content.
+- Replace temporary Unsplash reference photos with real completed-project photos later.
+- Founder photo placeholder is reserved for Balu Aware's photo.
+
+Publishing:
+- This package is ready for free static hosting (GitHub Pages or Netlify).
+- It is NOT published publicly yet. Publishing requires signing into a hosting provider and completing its upload/deploy flow. No hosting account was connected in this chat.
